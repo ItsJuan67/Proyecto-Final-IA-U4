@@ -1,31 +1,4 @@
 """Reglas de recomendación derivadas de publicaciones de la CFE.
-
-Fuentes (sección 5 del documento del proyecto):
-* [SMA] CFE, "Somos más que ahorro". https://app.cfe.mx/Libros/LIBRO_Somos_mas_que_ahorro.pdf
-  - p. 58 "Conservación/ahorro de energía y eficiencia energética en aparatos electrónicos"
-  - p. 60-61 "Consideraciones para aires acondicionados"
-  - p. 62 "Iluminar y ahorrar es posible"
-* [YHL] CFE, "¡Y se hizo la luz! 18 preguntas para aprender sobre energía eléctrica".
-  https://app.cfe.mx/Libros/LIBRO_se_hizo_la_luz.pdf
-  - p. 110 "¿Qué otras maneras hay para ahorrar la energía eléctrica?"
-  - p. 111 "Tips para ahorrar energía de forma cotidiana"
-
-Hechos del aparato
-------------------
-Los hechos se piden por separado (estado, ocupación, ajuste de temperatura...),
-porque Appliances es un consumo agregado y no permite atribuir el consumo a
-un equipo sin mediciones por aparato. Cada hecho puede valer:
-  * un valor (True/False/número)  -> se evalúa la regla;
-  * None                          -> dato DESCONOCIDO: si la regla lo necesita,
-                                     queda pendiente y se indica qué confirmar;
-  * ausente del diccionario       -> el usuario no reportó ese aparato: la regla
-                                     no se evalúa (se mira el dato principal: el
-                                     estado del equipo o la primera entrada).
-
-Orden de las recomendaciones aplicables: puntaje = grado de activación x impacto
-(el impacto es un criterio del equipo: el aire acondicionado y las fugas pesan
-más porque son las cargas más grandes). Empates: por id. Las pendientes se
-listan después, también por impacto.
 """
 from __future__ import annotations
 
