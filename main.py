@@ -1,12 +1,4 @@
-"""Diagnóstico del consumo eléctrico con lógica difusa — Proyecto U4, Inteligencia Artificial.
-
-Uso:
-    python main.py --controladas     # pruebas C1–C6 (no requieren descargar el modelo)
-    python main.py --historicas      # pruebas H1–H3 con Chronos-Bolt Tiny y el dataset de Hugging Face
-    python main.py --pruebas         # todas las pruebas + gráficas
-    python main.py --interactivo     # diagnóstico de un corte preguntando los datos del aparato
-    python main.py --graficas        # solo las funciones de pertenencia y la superficie
-"""
+"""Diagnóstico del consumo eléctrico con lógica difusa — Proyecto U4, Inteligencia Artificial"""
 from __future__ import annotations
 
 import argparse
