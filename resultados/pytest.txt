@@ -1,0 +1,28 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-9.2.0, pluggy-1.7.0 -- /sessions/rcw-017fffya11fvlyvaabtmqf1q/venv_u4/bin/python
+rootdir: /sessions/rcw-017fffya11fvlyvaabtmqf1q/mnt/Proyecto_Final
+plugins: anyio-4.16.0
+collecting ... collected 20 items
+
+tests/test_proyecto.py::test_casos_controlados[p0-80-0-60-15-baja] PASSED [  5%]
+tests/test_proyecto.py::test_casos_controlados[p1-80-50-60-50-media] PASSED [ 10%]
+tests/test_proyecto.py::test_casos_controlados[p2-80-80-100-95-alta] PASSED [ 15%]
+tests/test_proyecto.py::test_casos_controlados[p3-80-25-45-33.333333333333336-baja] PASSED [ 20%]
+tests/test_proyecto.py::test_traslape_a_mano PASSED                      [ 25%]
+tests/test_proyecto.py::test_sin_referencia PASSED                       [ 30%]
+tests/test_proyecto.py::test_exceso_nunca_negativo PASSED                [ 35%]
+tests/test_proyecto.py::test_toda_entrada_activa_alguna_regla_y_extremos PASSED [ 40%]
+tests/test_proyecto.py::test_monotonia_practica PASSED                   [ 45%]
+tests/test_proyecto.py::test_c2_vs_c4 PASSED                             [ 50%]
+tests/test_proyecto.py::test_regla_gradual_temperatura PASSED            [ 55%]
+tests/test_proyecto.py::test_aa_apagado_no_aplica PASSED                 [ 60%]
+tests/test_proyecto.py::test_sin_hechos_no_hay_recomendaciones PASSED    [ 65%]
+tests/test_proyecto.py::test_todas_las_reglas_tienen_fuente_cfe PASSED   [ 70%]
+tests/test_proyecto.py::test_contexto_y_huecos PASSED                    [ 75%]
+tests/test_proyecto.py::test_referencia_mediana_14_dias PASSED           [ 80%]
+tests/test_proyecto.py::test_corte_se_mueve_si_falta_lectura PASSED      [ 85%]
+tests/test_proyecto.py::test_historico_no_usa_la_lectura_real PASSED     [ 90%]
+tests/test_proyecto.py::test_historial_insuficiente PASSED               [ 95%]
+tests/test_proyecto.py::test_c5_muestra_pronostico_sin_prioridad PASSED  [100%]
+
+============================== 20 passed in 0.65s ==============================

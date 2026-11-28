@@ -1,0 +1,147 @@
+
+Entradas: P10/P50/P90 = 56/80/104 Wh, referencia = 80 Wh
+Comprobación del documento: Exceso 0 % y amplitud 60 %
+Resultado esperado por el equipo: 15.0 baja (S2)
+==============================================================================
+ CASO C1 · Consumo habitual
+==============================================================================
+ Consumo esperado (valores cargados directamente): P50 = 80.0 Wh
+   Banda predictiva P10–P90: 56.0 – 104.0 Wh
+ Consumo habitual (mediana 14 días, misma franja): 80.0 Wh
+   El pronóstico está exactamente en lo habitual -> exceso = 0.0 %, amplitud de banda = 60.0 %
+
+ Lógica difusa (Sugeno orden 0, fuerza = mínimo, salida = promedio ponderado):
+   Exceso = 0.0 %  ->  μ_bajo=1.000, μ_medio=0.000, μ_alto=0.000
+   Amplitud = 60.0 %  ->  μ_estrecha=0.000, μ_media=1.000, μ_amplia=0.000
+   Reglas activadas:
+     S2: SI exceso es bajo Y banda es media -> z=15  w=min(1.000, 1.000)=1.000
+   Prioridad = (1.000·15) / (1.000) = 15.00  ->  BAJA
+
+ >>> PRIORIDAD DE VERIFICACIÓN: 15.0 / 100  (BAJA)
+
+ Acciones de ahorro sugeridas (CFE):
+   (No se reportaron hechos de aparatos; no hay recomendaciones específicas.)
+==============================================================================
+
+Entradas: P10/P50/P90 = 96/120/144 Wh, referencia = 80 Wh, hechos = {'aa_encendido': True, 'temp_termostato_c': 21, 'habitacion_ocupada': True, 'dias_desde_limpieza_filtro': 20}
+Comprobación del documento: Exceso 50 % y amplitud 60 %
+Resultado esperado por el equipo: 50.0 media (S5)
+==============================================================================
+ CASO C2 · Exceso
+==============================================================================
+ Consumo esperado (valores cargados directamente): P50 = 120.0 Wh
+   Banda predictiva P10–P90: 96.0 – 144.0 Wh
+ Consumo habitual (mediana 14 días, misma franja): 80.0 Wh
+   El pronóstico está 40.0 Wh por encima de lo habitual -> exceso = 50.0 %, amplitud de banda = 60.0 %
+
+ Lógica difusa (Sugeno orden 0, fuerza = mínimo, salida = promedio ponderado):
+   Exceso = 50.0 %  ->  μ_bajo=0.000, μ_medio=0.667, μ_alto=0.000
+   Amplitud = 60.0 %  ->  μ_estrecha=0.000, μ_media=1.000, μ_amplia=0.000
+   Reglas activadas:
+     S5: SI exceso es medio Y banda es media -> z=50  w=min(0.667, 1.000)=0.667
+   Prioridad = (0.667·50) / (0.667) = 50.00  ->  MEDIA
+
+ >>> PRIORIDAD DE VERIFICACIÓN: 50.0 / 100  (MEDIA)
+
+ Acciones de ahorro sugeridas (CFE):
+   1. [R1 · Aire acondicionado · grado 0.75] Sube el termostato al rango de 24 a 26 °C; por debajo de 20 °C el compresor trabaja de más.
+      Regla: SI AA encendido Y termostato por debajo de 24 °C (activación gradual: 0 en 24 °C, 1 en 20 °C o menos)
+      Fuente: CFE. Somos más que ahorro, p. 60, Consideraciones para aires acondicionados. https://app.cfe.mx/Libros/LIBRO_Somos_mas_que_ahorro.pdf
+   2. [R3 · Aire acondicionado · grado 1.00] Limpia el filtro de aire: los filtros sucios sobrecargan el compresor.
+      Regla: SI Días desde la última limpieza del filtro > 15
+      Fuente: CFE. Somos más que ahorro, p. 61, Consideraciones para aires acondicionados. https://app.cfe.mx/Libros/LIBRO_Somos_mas_que_ahorro.pdf
+==============================================================================
+
+Entradas: P10/P50/P90 = 96/144/176 Wh, referencia = 80 Wh
+Comprobación del documento: Exceso 80 % y amplitud 100 %
+Resultado esperado por el equipo: 95.0 alta (S9)
+==============================================================================
+ CASO C3 · Exceso y banda amplia
+==============================================================================
+ Consumo esperado (valores cargados directamente): P50 = 144.0 Wh
+   Banda predictiva P10–P90: 96.0 – 176.0 Wh
+ Consumo habitual (mediana 14 días, misma franja): 80.0 Wh
+   El pronóstico está 64.0 Wh por encima de lo habitual -> exceso = 80.0 %, amplitud de banda = 100.0 %
+
+ Lógica difusa (Sugeno orden 0, fuerza = mínimo, salida = promedio ponderado):
+   Exceso = 80.0 %  ->  μ_bajo=0.000, μ_medio=0.000, μ_alto=1.000
+   Amplitud = 100.0 %  ->  μ_estrecha=0.000, μ_media=0.000, μ_amplia=1.000
+   Reglas activadas:
+     S9: SI exceso es alto Y banda es amplia -> z=95  w=min(1.000, 1.000)=1.000
+   Prioridad = (1.000·95) / (1.000) = 95.00  ->  ALTA
+
+ >>> PRIORIDAD DE VERIFICACIÓN: 95.0 / 100  (ALTA)
+
+ Acciones de ahorro sugeridas (CFE):
+   (No se reportaron hechos de aparatos; no hay recomendaciones específicas.)
+==============================================================================
+
+Entradas: P10/P50/P90 = 96/120/144 Wh, referencia = 80 Wh, hechos = {'aa_encendido': True, 'temp_termostato_c': None, 'habitacion_ocupada': True, 'dias_desde_limpieza_filtro': 20}
+Comprobación del documento: Igual que C2 con la temperatura del termostato desconocida
+Resultado esperado por el equipo: 50.0 media; R1 queda pendiente
+==============================================================================
+ CASO C4 · Dato desconocido
+==============================================================================
+ Consumo esperado (valores cargados directamente): P50 = 120.0 Wh
+   Banda predictiva P10–P90: 96.0 – 144.0 Wh
+ Consumo habitual (mediana 14 días, misma franja): 80.0 Wh
+   El pronóstico está 40.0 Wh por encima de lo habitual -> exceso = 50.0 %, amplitud de banda = 60.0 %
+
+ Lógica difusa (Sugeno orden 0, fuerza = mínimo, salida = promedio ponderado):
+   Exceso = 50.0 %  ->  μ_bajo=0.000, μ_medio=0.667, μ_alto=0.000
+   Amplitud = 60.0 %  ->  μ_estrecha=0.000, μ_media=1.000, μ_amplia=0.000
+   Reglas activadas:
+     S5: SI exceso es medio Y banda es media -> z=50  w=min(0.667, 1.000)=0.667
+   Prioridad = (0.667·50) / (0.667) = 50.00  ->  MEDIA
+
+ >>> PRIORIDAD DE VERIFICACIÓN: 50.0 / 100  (MEDIA)
+
+ Acciones de ahorro sugeridas (CFE):
+   1. [R3 · Aire acondicionado · grado 1.00] Limpia el filtro de aire: los filtros sucios sobrecargan el compresor.
+      Regla: SI Días desde la última limpieza del filtro > 15
+      Fuente: CFE. Somos más que ahorro, p. 61, Consideraciones para aires acondicionados. https://app.cfe.mx/Libros/LIBRO_Somos_mas_que_ahorro.pdf
+   ? [R1 · Aire acondicionado] No se puede evaluar: falta confirmar -> ¿A qué temperatura (°C) está ajustado el termostato del aire acondicionado?
+==============================================================================
+
+Entradas: P10/P50/P90 = 96/120/144 Wh, referencia = sin dato
+Comprobación del documento: Mostrar el pronóstico e indicar que falta la referencia
+Resultado esperado por el equipo: Sin calcular
+==============================================================================
+ CASO C5 · Sin referencia
+==============================================================================
+ Consumo esperado (valores cargados directamente): P50 = 120.0 Wh
+   Banda predictiva P10–P90: 96.0 – 144.0 Wh
+ Consumo habitual: SIN DATO (no hay lecturas de la misma franja en los 14 días previos,
+   o la referencia vale cero). La prioridad queda SIN CALCULAR.
+   Para calcularla se necesita el consumo habitual de esa franja horaria.
+
+ Acciones de ahorro sugeridas (CFE):
+   (No se reportaron hechos de aparatos; no hay recomendaciones específicas.)
+==============================================================================
+
+Entradas: P10/P50/P90 = 82/100/118 Wh, referencia = 80 Wh
+Comprobación del documento: Exceso 25 % y amplitud 45 % (zona de traslape)
+Resultado esperado por el equipo: 33.3 baja (S1, S2, S4, S5)
+==============================================================================
+ CASO C6 · Traslape (comprobación manual)
+==============================================================================
+ Consumo esperado (valores cargados directamente): P50 = 100.0 Wh
+   Banda predictiva P10–P90: 82.0 – 118.0 Wh
+ Consumo habitual (mediana 14 días, misma franja): 80.0 Wh
+   El pronóstico está 20.0 Wh por encima de lo habitual -> exceso = 25.0 %, amplitud de banda = 45.0 %
+
+ Lógica difusa (Sugeno orden 0, fuerza = mínimo, salida = promedio ponderado):
+   Exceso = 25.0 %  ->  μ_bajo=0.250, μ_medio=0.500, μ_alto=0.000
+   Amplitud = 45.0 %  ->  μ_estrecha=0.500, μ_media=0.500, μ_amplia=0.000
+   Reglas activadas:
+     S1: SI exceso es bajo Y banda es estrecha -> z=5  w=min(0.250, 0.500)=0.250
+     S2: SI exceso es bajo Y banda es media -> z=15  w=min(0.250, 0.500)=0.250
+     S4: SI exceso es medio Y banda es estrecha -> z=40  w=min(0.500, 0.500)=0.500
+     S5: SI exceso es medio Y banda es media -> z=50  w=min(0.500, 0.500)=0.500
+   Prioridad = (0.250·5 + 0.250·15 + 0.500·40 + 0.500·50) / (0.250 + 0.250 + 0.500 + 0.500) = 33.33  ->  BAJA
+
+ >>> PRIORIDAD DE VERIFICACIÓN: 33.3 / 100  (BAJA)
+
+ Acciones de ahorro sugeridas (CFE):
+   (No se reportaron hechos de aparatos; no hay recomendaciones específicas.)
+==============================================================================

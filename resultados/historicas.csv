@@ -1,0 +1,4 @@
+caso,estado,corte,objetivo,cambios_corte,p10,p50,p90,referencia,real,ultima_lectura,exceso_%,amplitud_%,prioridad,nivel,reglas_sugeno,error_chronos_Wh,error_ultima_Wh,recomendaciones,pendientes
+H1 · Mañana,ok,2016-02-15 06:50,2016-02-15 07:00,[],25.48,37.65,52.72,50.0,70.0,30.0,0.0,54.48,13.16,baja,"['S1 (w=0.184, z=5)', 'S2 (w=0.816, z=15)']",32.35,40.0,[],[]
+H2 · Mediodía,ok,2016-03-15 13:50,2016-03-15 14:00,[],40.63,53.59,106.19,70.0,50.0,50.0,0.0,93.65,27.49,baja,"['S2 (w=0.159, z=15)', 'S3 (w=0.788, z=30)']",3.59,0.0,[],[]
+H3 · Tarde,ok,2016-04-15 18:40,2016-04-15 18:50,[],59.67,111.31,258.99,125.0,100.0,100.0,0.0,159.46,30.0,baja,"['S3 (w=1.000, z=30)']",11.31,0.0,[],[]

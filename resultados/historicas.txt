@@ -1,0 +1,71 @@
+==============================================================================
+ CASO H1 · Mañana
+==============================================================================
+ Última lectura disponible: 15/02/2016 06:50   Intervalo pronosticado: 15/02/2016 07:00
+ Consumo esperado en los próximos 10 min (Chronos): P50 = 37.6 Wh
+   Banda predictiva P10–P90: 25.5 – 52.7 Wh
+ Consumo habitual (mediana 14 días, misma franja): 50.0 Wh
+   El pronóstico está 12.4 Wh por debajo de lo habitual -> exceso = 0.0 %, amplitud de banda = 54.5 %
+
+ Lógica difusa (Sugeno orden 0, fuerza = mínimo, salida = promedio ponderado):
+   Exceso = 0.0 %  ->  μ_bajo=1.000, μ_medio=0.000, μ_alto=0.000
+   Amplitud = 54.5 %  ->  μ_estrecha=0.184, μ_media=0.816, μ_amplia=0.000
+   Reglas activadas:
+     S1: SI exceso es bajo Y banda es estrecha -> z=5  w=min(1.000, 0.184)=0.184
+     S2: SI exceso es bajo Y banda es media -> z=15  w=min(1.000, 0.816)=0.816
+   Prioridad = (0.184·5 + 0.816·15) / (0.184 + 0.816) = 13.16  ->  BAJA
+
+ >>> PRIORIDAD DE VERIFICACIÓN: 13.2 / 100  (BAJA)
+
+ Acciones de ahorro sugeridas (CFE):
+   (No se reportaron hechos de aparatos; no hay recomendaciones específicas.)
+
+ Lectura real revelada: 70.0 Wh  |  error Chronos |P50−real| = 32.4 Wh  |  error última lectura (30.0 Wh) = 40.0 Wh
+==============================================================================
+==============================================================================
+ CASO H2 · Mediodía
+==============================================================================
+ Última lectura disponible: 15/03/2016 13:50   Intervalo pronosticado: 15/03/2016 14:00
+ Consumo esperado en los próximos 10 min (Chronos): P50 = 53.6 Wh
+   Banda predictiva P10–P90: 40.6 – 106.2 Wh
+ Consumo habitual (mediana 14 días, misma franja): 70.0 Wh
+   El pronóstico está 16.4 Wh por debajo de lo habitual -> exceso = 0.0 %, amplitud de banda = 93.7 %
+
+ Lógica difusa (Sugeno orden 0, fuerza = mínimo, salida = promedio ponderado):
+   Exceso = 0.0 %  ->  μ_bajo=1.000, μ_medio=0.000, μ_alto=0.000
+   Amplitud = 93.7 %  ->  μ_estrecha=0.000, μ_media=0.159, μ_amplia=0.788
+   Reglas activadas:
+     S2: SI exceso es bajo Y banda es media -> z=15  w=min(1.000, 0.159)=0.159
+     S3: SI exceso es bajo Y banda es amplia -> z=30  w=min(1.000, 0.788)=0.788
+   Prioridad = (0.159·15 + 0.788·30) / (0.159 + 0.788) = 27.49  ->  BAJA
+
+ >>> PRIORIDAD DE VERIFICACIÓN: 27.5 / 100  (BAJA)
+
+ Acciones de ahorro sugeridas (CFE):
+   (No se reportaron hechos de aparatos; no hay recomendaciones específicas.)
+
+ Lectura real revelada: 50.0 Wh  |  error Chronos |P50−real| = 3.6 Wh  |  error última lectura (50.0 Wh) = 0.0 Wh
+==============================================================================
+==============================================================================
+ CASO H3 · Tarde
+==============================================================================
+ Última lectura disponible: 15/04/2016 18:40   Intervalo pronosticado: 15/04/2016 18:50
+ Consumo esperado en los próximos 10 min (Chronos): P50 = 111.3 Wh
+   Banda predictiva P10–P90: 59.7 – 259.0 Wh
+ Consumo habitual (mediana 14 días, misma franja): 125.0 Wh
+   El pronóstico está 13.7 Wh por debajo de lo habitual -> exceso = 0.0 %, amplitud de banda = 159.5 %
+
+ Lógica difusa (Sugeno orden 0, fuerza = mínimo, salida = promedio ponderado):
+   Exceso = 0.0 %  ->  μ_bajo=1.000, μ_medio=0.000, μ_alto=0.000
+   Amplitud = 159.5 %  ->  μ_estrecha=0.000, μ_media=0.000, μ_amplia=1.000
+   Reglas activadas:
+     S3: SI exceso es bajo Y banda es amplia -> z=30  w=min(1.000, 1.000)=1.000
+   Prioridad = (1.000·30) / (1.000) = 30.00  ->  BAJA
+
+ >>> PRIORIDAD DE VERIFICACIÓN: 30.0 / 100  (BAJA)
+
+ Acciones de ahorro sugeridas (CFE):
+   (No se reportaron hechos de aparatos; no hay recomendaciones específicas.)
+
+ Lectura real revelada: 100.0 Wh  |  error Chronos |P50−real| = 11.3 Wh  |  error última lectura (100.0 Wh) = 0.0 Wh
+==============================================================================

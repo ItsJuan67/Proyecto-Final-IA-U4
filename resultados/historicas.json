@@ -1,0 +1,76 @@
+[
+  {
+    "caso": "H1 · Mañana",
+    "estado": "ok",
+    "corte": "2016-02-15 06:50",
+    "objetivo": "2016-02-15 07:00",
+    "cambios_corte": [],
+    "p10": 25.48,
+    "p50": 37.65,
+    "p90": 52.72,
+    "referencia": 50.0,
+    "real": 70.0,
+    "ultima_lectura": 30.0,
+    "exceso_%": 0.0,
+    "amplitud_%": 54.48,
+    "prioridad": 13.16,
+    "nivel": "baja",
+    "reglas_sugeno": [
+      "S1 (w=0.184, z=5)",
+      "S2 (w=0.816, z=15)"
+    ],
+    "error_chronos_Wh": 32.35,
+    "error_ultima_Wh": 40.0,
+    "recomendaciones": [],
+    "pendientes": []
+  },
+  {
+    "caso": "H2 · Mediodía",
+    "estado": "ok",
+    "corte": "2016-03-15 13:50",
+    "objetivo": "2016-03-15 14:00",
+    "cambios_corte": [],
+    "p10": 40.63,
+    "p50": 53.59,
+    "p90": 106.19,
+    "referencia": 70.0,
+    "real": 50.0,
+    "ultima_lectura": 50.0,
+    "exceso_%": 0.0,
+    "amplitud_%": 93.65,
+    "prioridad": 27.49,
+    "nivel": "baja",
+    "reglas_sugeno": [
+      "S2 (w=0.159, z=15)",
+      "S3 (w=0.788, z=30)"
+    ],
+    "error_chronos_Wh": 3.59,
+    "error_ultima_Wh": 0.0,
+    "recomendaciones": [],
+    "pendientes": []
+  },
+  {
+    "caso": "H3 · Tarde",
+    "estado": "ok",
+    "corte": "2016-04-15 18:40",
+    "objetivo": "2016-04-15 18:50",
+    "cambios_corte": [],
+    "p10": 59.67,
+    "p50": 111.31,
+    "p90": 258.99,
+    "referencia": 125.0,
+    "real": 100.0,
+    "ultima_lectura": 100.0,
+    "exceso_%": 0.0,
+    "amplitud_%": 159.46,
+    "prioridad": 30.0,
+    "nivel": "baja",
+    "reglas_sugeno": [
+      "S3 (w=1.000, z=30)"
+    ],
+    "error_chronos_Wh": 11.31,
+    "error_ultima_Wh": 0.0,
+    "recomendaciones": [],
+    "pendientes": []
+  }
+]
