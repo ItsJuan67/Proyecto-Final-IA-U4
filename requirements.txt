@@ -1,0 +1,9 @@
+# Pronóstico (Chronos-Bolt Tiny) y descarga del dataset de Hugging Face
+chronos-forecasting>=1.5
+torch>=2.2
+datasets>=2.18
+# Cálculo, gráficas y pruebas
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+pytest>=7.0
