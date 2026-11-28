@@ -1,9 +1,4 @@
-"""Pronóstico probabilístico con Chronos-Bolt Tiny.
-
-Modelo: https://huggingface.co/amazon/chronos-bolt-tiny (se ejecuta localmente
-con el paquete ``chronos-forecasting``). Recibe las 144 lecturas previas y
-devuelve los cuantiles P10, P50 y P90 del siguiente intervalo de 10 minutos.
-"""
+"""Pronóstico probabilístico con Chronos-Bolt Tiny"""
 from __future__ import annotations
 
 from dataclasses import dataclass
